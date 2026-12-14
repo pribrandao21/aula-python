@@ -8,5 +8,5 @@ nome = input("Qual é o seu nome? ")
 sobrenome = input("Qual é o seu sobrenome? ")
 #Mostre uma mensagem no terminal para cumprimentar o usuário pelo nome dela.
 print("Seja bem vinda, "+ nome + " " + sobrenome)
-# ou 
+# ou sasa
 #print(f"Seja bem vinda, {nome} {sobrenome}!")
